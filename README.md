@@ -2,7 +2,9 @@
 
 Ein 3D-Survival-Spiel im Browser. Du überlebst in einem abgelegenen Bergtal: Holz hacken, Feuer machen, jagen, bauen und dich vor Wölfen und Höhlenwesen schützen.
 
-**Spielen:** `index.html` im Browser öffnen, oder über GitHub Pages.
+## ▶ [Jetzt spielen: legrandjj6-star.github.io/waldgrenze](https://legrandjj6-star.github.io/waldgrenze/)
+
+Oder `index.html` herunterladen und im Browser öffnen.
 
 ## Mehrspieler
 
